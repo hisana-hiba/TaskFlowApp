@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "name": "Admin",
+      "email": "admin@gmail..com",
+      "role": "admin"
+    },
+    {
+      "id": "user2",
+      "name": "Staff1",
+      "email": "Staff1@gmail.com",
+      "role": "staff"
+    },
+    {
+      "id": "user3",
+      "name": "satff2",
+      "email": "satff2@gmail.com",
+      "role": "staff"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project1",
+      "name": "Product App",
+      "description": "Main product application development",
+      "archived": false,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task1",
+      "projectId": "project1",
+      "title": "Setup project structure",
+      "description": "Initialize the project with proper folder structure and dependencies",
+      "status": "done",
+      "priority": "high",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "dueDate": "2024-01-05T00:00:00.000Z",
+      "estimateHours": 8,
+      "timeSpentHours": 8,
+      "labels": ["setup", "infrastructure"],
+      "assigneeIds": ["user2"],
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "task2",
+      "projectId": "project1",
+      "title": "Implement authentication",
+      "description": "Add user authentication with login and registration",
+      "status": "inProgress",
+      "priority": "critical",
+      "startDate": "2024-01-06T00:00:00.000Z",
+      "dueDate": "2024-01-15T00:00:00.000Z",
+      "estimateHours": 16,
+      "timeSpentHours": 10,
+      "labels": ["feature", "security"],
+      "assigneeIds": ["user2"],
+      "createdAt": "2024-01-06T00:00:00.000Z",
+      "updatedAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "task3",
+      "projectId": "project1",
+      "title": "Design UI mockups",
+      "description": "Create UI mockups for all main screens",
+      "status": "inReview",
+      "priority": "high",
+      "startDate": "2024-01-02T00:00:00.000Z",
+      "dueDate": "2024-01-10T00:00:00.000Z",
+      "estimateHours": 24,
+      "timeSpentHours": 20,
+      "labels": ["design", "ui"],
+      "assigneeIds": ["user3"],
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-09T00:00:00.000Z"
+    },
+    {
+      "id": "task4",
+      "projectId": "project1",
+      "title": "API integration",
+      "description": "Integrate with backend REST API",
+      "status": "blocked",
+      "priority": "high",
+      "startDate": "2024-01-10T00:00:00.000Z",
+      "dueDate": "2024-01-20T00:00:00.000Z",
+      "estimateHours": 20,
+      "timeSpentHours": 5,
+      "labels": ["backend", "integration"],
+      "assigneeIds": ["user2", "user3"],
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "updatedAt": "2024-01-12T00:00:00.000Z"
+    },
+    {
+      "id": "task5",
+      "projectId": "project1",
+      "title": "Write documentation",
+      "description": "Create user and developer documentation",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2024-01-25T00:00:00.000Z",
+      "estimateHours": 12,
+      "timeSpentHours": 0,
+      "labels": ["documentation"],
+      "assigneeIds": ["user3"],
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "task6",
+      "projectId": "project1",
+      "title": "Performance optimization",
+      "description": "Optimize app performance and loading times",
+      "status": "todo",
+            "priority": "medium",
+      "dueDate": "2024-02-01T00:00:00.000Z",
+      "estimateHours": 16,
+      "timeSpentHours": 0,
+      "labels": ["performance"],
+      "assigneeIds": ["user2"],
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    }
+  ],
+  "subtasks": [
+    {
+      "id": "subtask1",
+      "taskId": "task1",
+      "title": "Setup Flutter project",
+      "status": "done",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "subtask2",
+      "taskId": "task1",
+      "title": "Configure CI/CD",
+      "status": "done",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "subtask3",
+      "taskId": "task2",
+      "title": "Implement login screen",
+      "status": "done",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-06T00:00:00.000Z",
+      "updatedAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": "subtask4",
+      "taskId": "task2",
+      "title": "Implement registration screen",
+      "status": "inProgress",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-08T00:00:00.000Z",
+      "updatedAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "subtask5",
+      "taskId": "task3",
+      "title": "Home screen design",
+      "status": "done",
+      "assigneeId": "user3",
+      "createdAt": "2024-01-02T00:00:00.000Z",
+      "updatedAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "subtask6",
+      "taskId": "task3",
+      "title": "Profile screen design",
+      "status": "inReview",
+      "assigneeId": "user3",
+      "createdAt": "2024-01-05T00:00:00.000Z",
+      "updatedAt": "2024-01-09T00:00:00.000Z"
+    },
+    {
+      "id": "subtask7",
+      "taskId": "task4",
+      "title": "Setup API client",
+      "status": "done",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "updatedAt": "2024-01-11T00:00:00.000Z"
+    },
+    {
+      "id": "subtask8",
+      "taskId": "task4",
+      "title": "Implement data models",
+      "status": "blocked",
+      "assigneeId": "user2",
+      "createdAt": "2024-01-11T00:00:00.000Z",
+      "updatedAt": "2024-01-12T00:00:00.000Z"
+    }
+  ]
+}
